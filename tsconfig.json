@@ -1,0 +1,56 @@
+{
+  "typeAcquisition": {
+    "include": [
+      "jest"
+    ]
+  },
+  "compilerOptions": {
+    "module": "amd",
+    "target": "ESNext",
+    "sourceMap": true,
+    "experimentalDecorators": true,
+    "moduleResolution": "node",
+    "newLine": "LF",
+    "baseUrl": ".",
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "erasableSyntaxOnly": false,
+    "allowUnusedLabels": true,
+    "allowUnreachableCode": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": false,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "lib": [
+      "ESNext",
+      "dom"
+    ],
+    "paths": {
+      "hello-world": [
+        "__mocks__/hello-world"
+      ],
+      "hello-world/*": [
+        "__mocks__/hello-world/*"
+      ]
+    },
+    "rootDir": "./"
+  },
+  "include": [
+    "src/",
+    "__tests__",
+    "__mocks__",
+    "scripts/"
+  ],
+  "exclude": [
+    "node_modules"
+  ],
+  "$schema": "https://www.schemastore.org/tsconfig.json"
+}
+

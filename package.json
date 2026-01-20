@@ -1,0 +1,23 @@
+{
+  "name": "ts-jest-template",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Alex Howley",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "npx tsc --project tsconfig.build.json",
+    "test": "npm run build && jest --coverage",
+    "hello-world": "npx tsx ./scripts/hello-world.ts --project tsconfig.scripts.json",
+    "dev": "npx tsx ./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "prettier": "^3.2.5",
+    "ts-jest": "^29.4.4",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
